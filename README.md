@@ -4,8 +4,9 @@
 
 Panduan latihan beban untuk pemula, dalam bahasa Indonesia. Gratis, tanpa login, dan bisa dipakai offline setelah dibuka sekali.
 
-- 66 gerakan dengan animasi 3D (barbel, dumbbell, kettlebell, mesin, dan tanpa alat)
-- 5 paket latihan yang menyesuaikan tujuan, jadwal, alat, dan riwayat beban
+- 77 gerakan dengan animasi 3D (barbel, dumbbell, kettlebell, Smith machine, mesin, dan tanpa alat)
+- Program mingguan: 5 paket siap pakai atau susun sendiri, termasuk kardio dan pindah hari
+- Atur sendiri: pilih bagian badan dan durasi, jumlah gerakannya dihitung otomatis
 - Saran beban, timer istirahat dengan alarm, pengganti saat alat ramai, dan evaluasi progres
 
 ## Data pengguna
